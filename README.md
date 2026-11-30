@@ -6,7 +6,8 @@
 🔗 Репозиторий: [mopexsky/vitamin-d-rag](https://github.com/mopexsky/vitamin-d-rag)
 # vitamin-d-rag
 
-RAG-поиск по смыслу про витамин D: Sentence Transformers + Streamlit.
+💊 RAG-система для поиска информации о витамине D: семантический поиск + понятный интерфейс.  
+Проект показывает, как связать Sentence Transformers и Streamlit, чтобы получать ответы строго по базе знаний, без «галлюцинаций».
 
 ## Как запустить проект
 
