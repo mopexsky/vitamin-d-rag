@@ -18,10 +18,4 @@
   ```bash
   python chunking
   ```
-  ```bash
-  streamlit run app
-  ```
-  ```bash
-  pip install -r requirements.txt
-  streamlit run app.py
-  ```
+  
