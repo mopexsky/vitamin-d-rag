@@ -3,7 +3,7 @@
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/license/mit/)
 [![Streamlit](https://img.shields.io/badge/Built_with-Streamlit-ff4b4b.svg)](https://streamlit.io/)
 
-🔗 Репозиторий: [mopexsky/vitamin-d-rag](https://github.com/mopexsky/vitamin-d-rag)
+🔗 Репозиторий: [mopexsky/vitamin-d-rag](https://vitamin-d-rag.streamlit.app/)
 # vitamin-d-rag
 
 💊 RAG-система для поиска информации о витамине D: семантический поиск + понятный интерфейс.  
